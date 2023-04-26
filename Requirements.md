@@ -7,4 +7,5 @@
 
 - TI-84 Plus CE
 
+If you have a calculator that does not have the above requirements and it works please inform me including the steps and you will be credited in the comment of the post.
 
