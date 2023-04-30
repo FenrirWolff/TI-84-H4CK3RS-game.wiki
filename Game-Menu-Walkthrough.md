@@ -21,11 +21,11 @@ No information is available at this time as currently is not coded in the game.
 ![Capture5-1682538409815](https://user-images.githubusercontent.com/56287928/234686131-00e85aff-d244-4f71-aa9c-2d0a211ef765.png)
 
 This is where your computer lives. The options are as follows:
-1. This one shows you your Current CPU and its speed. This will incorporate how fast you can get into a gateway (attempts by pressing [ENTER])
-2. **COMING SOON**: RAM is one of the most important items in your computer. Programs are temporarily stored in RAM as they run. It is also how you view this page. The faster your RAM the quicker something can get done.
-3. This shows what GPU you have installed. It is the same as CPU in its design however, its soul purpose at this time is to make more credits or money you have in the game. The GPU is more efficient than the CPU.
-4. **COMING SOON** Thermals houses your sensors. In this menu you can cool your components. Things inside a computer do not like it hot nor do they work right when they overheat. This is something you will have to look out for in due time.
-5. Software is as it says. It shows you your current software versions and what you have installed on your computer. The version of the software is important. The higher the version the more efficient or how quickly it can do things.
+1. **CPU**: This one shows you your Current CPU and its speed. This will incorporate how fast you can get into a gateway (attempts by pressing [ENTER])
+2. **COMING SOON**: **RAM** is one of the most important items in your computer. Programs are temporarily stored in RAM as they run. It is also how you view this page. The faster your RAM the quicker something can get done.
+3. **GPU**: This shows what GPU you have installed. It is the same as CPU in its design however, its soul purpose at this time is to make more credits or money you have in the game. The GPU is more efficient than the CPU.
+4. **COMING SOON** **Thermals** houses your sensors. In this menu you can cool your components. Things inside a computer do not like it hot nor do they work right when they overheat. This is something you will have to look out for in due time.
+5. **Software** is as it says. It shows you your current software versions and what you have installed on your computer. The version of the software is important. The higher the version the more efficient or how quickly it can do things.
 6. **COMING SOON**: In **Settings** this is where you can change power properties of your hardware.
 
 # Finances
