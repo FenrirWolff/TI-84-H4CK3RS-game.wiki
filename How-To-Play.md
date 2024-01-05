@@ -1,7 +1,7 @@
 # Controls
 Use the 🔼🔽◀▶, Enter and Graph keys
 
-## Gateway
+# Gateway
 The Gateway is your access point, your remote access point to your hardware
 
 ### Miner
