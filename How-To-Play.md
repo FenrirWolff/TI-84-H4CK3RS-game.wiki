@@ -1,1 +1,7 @@
-Kind of quiet. Nothing to see here at this time. This will be filled out as time goes on and the game is developed.
+# How To Play
+
+## Gateway
+The Gateway is your access point, your remote access point to your hardware
+
+### Miner
+Note: _**This does not generate any form of real crypto. It is purely fictional currency related to the game.**_
