@@ -3,7 +3,7 @@
 ## Gateway
 
 ### Miner
-Note: **This does not generate real crypto. It is purely fictional currency related to the game.**
+Note: _**This does not generate real crypto. It is purely fictional currency related to the game.**_
 
 
 
